@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Al-Rozenstein
 - 👀 I’m interested in data Science, backend development, world history and geopolotics.
-- 🌱 I’m currently studying Computer Science and Biology at HUJI
+- 🌱 I’m a Computer Science grad from HUJI
 
 
 <!---
