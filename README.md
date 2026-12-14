@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Al-Rozenstein
+- 👋 Hi, I’m @Al_ro1492
 - 👀 I’m interested in data Science, backend development, world history and geopolotics.
 - 🌱 I’m a Computer Science grad from HUJI
 
